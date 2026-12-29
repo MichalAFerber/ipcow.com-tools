@@ -7,7 +7,7 @@ import { RECORD_TYPES, type RecordData, type RecordType, type ResourceRecord } f
 export const PROPAGATION_RESOLVERS = [
   { label: 'Quad9', url: 'https://dns.quad9.net/dns-query' },
   { label: 'Cloudflare', url: 'https://cloudflare-dns.com/dns-query' },
-  { label: 'Mullvad', url: 'https://dns.mullvad.net/dns-query' },
+  { label: 'DNS.SB', url: 'https://dns.sb/dns-query' },
   { label: 'AdGuard', url: 'https://dns.adguard-dns.com/dns-query' },
 ] as const;
 
